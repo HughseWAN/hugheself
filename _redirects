@@ -1,1 +1,3 @@
 /api/yahoo/*  https://query1.finance.yahoo.com/v8/finance/chart/:splat  200
+/api/yahooqs/*  https://query1.finance.yahoo.com/v10/finance/quoteSummary/:splat  200
+/api/yahooq/*  https://query1.finance.yahoo.com/v7/finance/quote  200
